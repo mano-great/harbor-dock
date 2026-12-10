@@ -1,0 +1,7 @@
+HarborDock.exe
+*.user
+*.suo
+bin/
+obj/
+.vs/
+
